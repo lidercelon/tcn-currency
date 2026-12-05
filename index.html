@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TCN Currency List</title>
+
+<style>
+    body {scrollbar-width: ;
+        background: #101722;
+        color: #e8edf5;
+        font-family: Arial, sans-serif;
+        padding: 35px 20px;
+    }
+
+    .container {
+        max-width: 1050px;
+        margin: auto;
+    }
+
+    h1 {
+        color: #e8c66a;
+        font-size: 27px;
+        letter-spacing: 2px;
+        margin-bottom: 6px;
+        border-left: 4px solid #e8c66a;
+        padding-left: 14px;
+    }
+
+    .updated {
+        color: #8996a8;
+        font-size: 12px;
+        letter-spacing: 1px;
+        margin: 0 0 25px 18px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+        border: 1px solid #303d50;
+        border-radius: 9px;
+        background: #182332;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        min-width: 750px;
+    }
+
+    th {
+        background: #243348;
+        color: #e8c66a;
+        padding: 16px 14px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    td {
+        padding: 15px 14px;
+        border-bottom: 1px solid #2b3849;
+        font-size: 14px;
+    }
+
+    tbody tr:nth-child(even) {
+        background: #1d2a3a;
+    }
+
+    tbody tr:hover {
+        background: #29394d;
+    }
+
+    .currency {
+        color: #ffffff;
+        font-weight: bold;
+    }
+
+    .symbol {
+        color: #e8c66a;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .rate {
+        color: #a9d9c0;
+        font-weight: bold;
+    }
+
+    .coins {
+        color: #b5c2d3;
+    }
+
+    .footer {
+        margin-top: 16px;
+        color: #65758a;
+        font-size: 11px;
+        text-align: right;
+        letter-spacing: 1px;
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>TCN CURRENCY LIST</h1>
+    <p class="updated">LAST UPDATED: 5 DECEMBER</p>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Currency</th>
+                    <th>Symbol</th>
+                    <th>Rate in USD</th>
+                    <th>Rate in AED</th>
+                    <th>Banknotes</th>
+                    <th>Coins</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td class="currency">Celonian Cens</td>
+                    <td class="symbol">C\</td>
+                    <td class="rate">1.00</td>
+                    <td class="rate">3.67</td>
+                    <td>1, 2, 5, 10, 20, 50, 100</td>
+                    <td class="coins">0.5, 0.25</td>
+                </tr>
+
+                <tr>
+                    <td class="currency">Estravian Robux</td>
+                    <td class="symbol">E$R</td>
+                    <td class="rate">1.63</td>
+                    <td class="rate">6.00</td>
+                    <td>1, 5, 10, 25, 50, 100, 500</td>
+                    <td class="coins">0.5, 0.25</td>
+                </tr>
+
+                <tr>
+                    <td class="currency">Democratian Jechs</td>
+                    <td class="symbol">JS¥</td>
+                    <td class="rate">1.50</td>
+                    <td class="rate">5.51</td>
+                    <td>5, 10, 20, 50, 100, 200, 500</td>
+                    <td class="coins">10, 5, 1, 0.5, 0.25</td>
+                </tr>
+
+                <tr>
+                    <td class="currency">Gerfanese Gercoins</td>
+                    <td class="symbol">GC♛</td>
+                    <td class="rate">2.00</td>
+                    <td class="rate">7.34</td>
+                    <td>5, 10, 20, 50, 100, 200, 500</td>
+                    <td class="coins">1, 0.5</td>
+                </tr>
+
+                <tr>
+                    <td class="currency">The Valdren Crown</td>
+                    <td class="symbol">VC⚜</td>
+                    <td class="rate">0.50</td>
+                    <td class="rate">1.84</td>
+                    <td>1, 2, 5, 10, 20, 50, 100, 200, 500</td>
+                    <td class="coins">1, 0.5</td>
+                </tr>
+
+                <tr>
+                    <td class="currency">Bloxlandian Robux</td>
+                    <td class="symbol">R$</td>
+                    <td class="rate">0.00973</td>
+                    <td class="rate">0.0357</td>
+                    <td>10, 20, 50, 100, 200, 500, 1000</td>
+                    <td class="coins">NONE</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        TCN • OFFICIAL CURRENCY REGISTER
+    </div>
+
+</div>
+</body>
+</html>
