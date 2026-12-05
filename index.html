@@ -7,39 +7,92 @@
 <title>TCN Currency List</title>
 
 <style>
-    body {scrollbar-width: ;
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
         background: #101722;
         color: #e8edf5;
         font-family: Arial, sans-serif;
+        overflow-x: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         padding: 35px 20px;
     }
 
+    /* ANIMATED MAP BACKGROUND */
+
+    .map-background {
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+        background-image: url("tcn-map.png");
+        background-repeat: repeat-x;
+        background-size: auto 100%;
+        background-position: 0 0;
+        animation: mapScroll 120s linear infinite;
+    }
+
+    @keyframes mapScroll {
+        from {
+            background-position: 0 0;
+        }
+        to {
+            background-position: -2000px 0;
+        }
+    }
+
+    /* DARK OVERLAY */
+
+    .map-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(10, 17, 29, 0.82);
+        z-index: -1;
+        pointer-events: none;
+    }
+
+    /* MAIN CONTENT */
+
     .container {
-        max-width: 1050px;
+        width: 100%;
+        max-width: 1100px;
+        position: relative;
+        z-index: 1;
         margin: auto;
     }
 
+    /* TITLE */
+
     h1 {
         color: #e8c66a;
-        font-size: 27px;
+        font-size: 28px;
         letter-spacing: 2px;
-        margin-bottom: 6px;
+        margin-bottom: 7px;
         border-left: 4px solid #e8c66a;
         padding-left: 14px;
     }
 
     .updated {
-        color: #8996a8;
+        color: #a0acbd;
         font-size: 12px;
-        letter-spacing: 1px;
-        margin: 0 0 25px 18px;
+        letter-spacing: 1.5px;
+        margin: 0 0 28px 18px;
     }
+
+    /* TABLE */
 
     .table-wrapper {
         overflow-x: auto;
-        border: 1px solid #303d50;
+        border: 1px solid rgba(232, 198, 106, 0.25);
         border-radius: 9px;
-        background: #182332;
+        background: rgba(24, 35, 50, 0.91);
+        backdrop-filter: blur(8px);
+        box-shadow: 0 12px 45px rgba(0, 0, 0, 0.3);
     }
 
     table {
@@ -50,26 +103,36 @@
     }
 
     th {
-        background: #243348;
+        background: rgba(36, 51, 72, 0.98);
         color: #e8c66a;
-        padding: 16px 14px;
+        padding: 17px 14px;
         font-size: 12px;
         text-transform: uppercase;
         letter-spacing: 1px;
+        white-space: nowrap;
     }
 
     td {
-        padding: 15px 14px;
-        border-bottom: 1px solid #2b3849;
+        padding: 16px 14px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
         font-size: 14px;
+        white-space: nowrap;
+    }
+
+    tbody tr {
+        transition: background 0.2s ease;
     }
 
     tbody tr:nth-child(even) {
-        background: #1d2a3a;
+        background: rgba(29, 42, 58, 0.75);
     }
 
     tbody tr:hover {
-        background: #29394d;
+        background: rgba(75, 91, 111, 0.55);
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
     }
 
     .currency {
@@ -92,23 +155,57 @@
         color: #b5c2d3;
     }
 
+    /* FOOTER */
+
     .footer {
-        margin-top: 16px;
-        color: #65758a;
+        margin-top: 18px;
+        color: #8996a8;
         font-size: 11px;
         text-align: right;
-        letter-spacing: 1px;
+        letter-spacing: 1.5px;
     }
+
+    /* MOBILE */
+
+    @media (max-width: 600px) {
+        body {
+            padding: 25px 12px;
+        }
+
+        h1 {
+            font-size: 22px;
+        }
+
+        .updated {
+            font-size: 10px;
+        }
+    }
+
+    /* REDUCED MOTION ACCESSIBILITY */
+
+    @media (prefers-reduced-motion: reduce) {
+        .map-background {
+            animation: none;
+        }
+    }
+
 </style>
 </head>
 
 <body>
+
+<!-- BACKGROUND -->
+<div class="map-background"></div>
+<div class="map-overlay"></div>
+
+<!-- MAIN CONTENT -->
 <div class="container">
 
     <h1>TCN CURRENCY LIST</h1>
     <p class="updated">LAST UPDATED: 5 DECEMBER</p>
 
     <div class="table-wrapper">
+
         <table>
             <thead>
                 <tr>
@@ -122,6 +219,7 @@
             </thead>
 
             <tbody>
+
                 <tr>
                     <td class="currency">Celonian Cens</td>
                     <td class="symbol">C\</td>
@@ -175,8 +273,10 @@
                     <td>10, 20, 50, 100, 200, 500, 1000</td>
                     <td class="coins">NONE</td>
                 </tr>
+
             </tbody>
         </table>
+
     </div>
 
     <div class="footer">
@@ -184,5 +284,6 @@
     </div>
 
 </div>
+
 </body>
 </html>
