@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,9 +7,7 @@
 <title>TCN Currency List</title>
 
 <style>
-    * {
-        box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
         margin: 0;
@@ -24,8 +22,6 @@
         padding: 35px 20px;
     }
 
-    /* ANIMATED MAP BACKGROUND */
-
     .map-background {
         position: fixed;
         inset: 0;
@@ -38,15 +34,9 @@
     }
 
     @keyframes mapScroll {
-        from {
-            background-position: 0 0;
-        }
-        to {
-            background-position: -2000px 0;
-        }
+        from { background-position: 0 0; }
+        to { background-position: -2000px 0; }
     }
-
-    /* DARK OVERLAY */
 
     .map-overlay {
         position: fixed;
@@ -56,8 +46,6 @@
         pointer-events: none;
     }
 
-    /* MAIN CONTENT */
-
     .container {
         width: 100%;
         max-width: 1100px;
@@ -65,8 +53,6 @@
         z-index: 1;
         margin: auto;
     }
-
-    /* TITLE */
 
     h1 {
         color: #e8c66a;
@@ -84,8 +70,6 @@
         margin: 0 0 28px 18px;
     }
 
-    /* TABLE */
-
     .table-wrapper {
         overflow-x: auto;
         border: 1px solid rgba(232, 198, 106, 0.25);
@@ -99,7 +83,7 @@
         width: 100%;
         border-collapse: collapse;
         text-align: left;
-        min-width: 750px;
+        min-width: 850px;
     }
 
     th {
@@ -119,9 +103,7 @@
         white-space: nowrap;
     }
 
-    tbody tr {
-        transition: background 0.2s ease;
-    }
+    tbody tr { transition: background 0.2s ease; }
 
     tbody tr:nth-child(even) {
         background: rgba(29, 42, 58, 0.75);
@@ -131,12 +113,15 @@
         background: rgba(75, 91, 111, 0.55);
     }
 
-    tbody tr:last-child td {
-        border-bottom: none;
-    }
+    tbody tr:last-child td { border-bottom: none; }
 
     .currency {
         color: #ffffff;
+        font-weight: bold;
+    }
+
+    .abbreviation {
+        color: #b5c2d3;
         font-weight: bold;
     }
 
@@ -151,11 +136,7 @@
         font-weight: bold;
     }
 
-    .coins {
-        color: #b5c2d3;
-    }
-
-    /* FOOTER */
+    .coins { color: #b5c2d3; }
 
     .footer {
         margin-top: 18px;
@@ -165,51 +146,34 @@
         letter-spacing: 1.5px;
     }
 
-    /* MOBILE */
-
     @media (max-width: 600px) {
-        body {
-            padding: 25px 12px;
-        }
-
-        h1 {
-            font-size: 22px;
-        }
-
-        .updated {
-            font-size: 10px;
-        }
+        body { padding: 25px 12px; }
+        h1 { font-size: 22px; }
+        .updated { font-size: 10px; }
     }
-
-    /* REDUCED MOTION ACCESSIBILITY */
 
     @media (prefers-reduced-motion: reduce) {
-        .map-background {
-            animation: none;
-        }
+        .map-background { animation: none; }
     }
-
 </style>
 </head>
 
 <body>
 
-<!-- BACKGROUND -->
 <div class="map-background"></div>
 <div class="map-overlay"></div>
 
-<!-- MAIN CONTENT -->
 <div class="container">
 
     <h1>TCN CURRENCY LIST</h1>
-    <p class="updated">LAST UPDATED: 5 DECEMBER</p>
+    <p class="updated">LAST UPDATED: 18 DECEMBER</p>
 
     <div class="table-wrapper">
-
         <table>
             <thead>
                 <tr>
                     <th>Currency</th>
+                    <th>Abbreviation</th>
                     <th>Symbol</th>
                     <th>Rate in USD</th>
                     <th>Rate in AED</th>
@@ -219,9 +183,9 @@
             </thead>
 
             <tbody>
-
                 <tr>
                     <td class="currency">Celonian Cens</td>
+                    <td class="abbreviation">CEN</td>
                     <td class="symbol">C\</td>
                     <td class="rate">1.00</td>
                     <td class="rate">3.67</td>
@@ -231,6 +195,7 @@
 
                 <tr>
                     <td class="currency">Estravian Robux</td>
+                    <td class="abbreviation">ESR</td>
                     <td class="symbol">E$R</td>
                     <td class="rate">1.63</td>
                     <td class="rate">6.00</td>
@@ -240,6 +205,7 @@
 
                 <tr>
                     <td class="currency">Democratian Jechs</td>
+                    <td class="abbreviation">DMJ</td>
                     <td class="symbol">JS¥</td>
                     <td class="rate">1.50</td>
                     <td class="rate">5.51</td>
@@ -249,43 +215,45 @@
 
                 <tr>
                     <td class="currency">Gerfanese Gercoins</td>
+                    <td class="abbreviation">GRC</td>
                     <td class="symbol">GC♛</td>
-                    <td class="rate">2.00</td>
-                    <td class="rate">7.34</td>
+                    <td class="rate">1.63</td>
+                    <td class="rate">6</td>
                     <td>5, 10, 20, 50, 100, 200, 500</td>
                     <td class="coins">1, 0.5</td>
                 </tr>
 
                 <tr>
-                    <td class="currency">The Valdren Crown</td>
-                    <td class="symbol">VC⚜</td>
-                    <td class="rate">0.50</td>
-                    <td class="rate">1.84</td>
-                    <td>1, 2, 5, 10, 20, 50, 100, 200, 500</td>
-                    <td class="coins">1, 0.5</td>
+                    <td class="currency">Slapkrones</td>
+                    <td class="abbreviation">SLP</td>
+                    <td class="symbol">SLP</td>
+                    <td class="rate">0.8</td>
+                    <td class="rate">2.94</td>
+                    <td>5, 10, 20, 50, 100, 500, 1000</td>
+                    <td class="coins">2, 1, 0.5</td>
                 </tr>
 
                 <tr>
                     <td class="currency">Bloxlandian Robux</td>
+                    <td class="abbreviation">BRR</td>
                     <td class="symbol">R$</td>
                     <td class="rate">0.00973</td>
                     <td class="rate">0.0357</td>
                     <td>10, 20, 50, 100, 200, 500, 1000</td>
                     <td class="coins">NONE</td>
                 </tr>
-               
+
                 <tr>
                     <td class="currency">Naman Yuans</td>
+                    <td class="abbreviation">NAY</td>
                     <td class="symbol">¥N</td>
                     <td class="rate">0.5</td>
                     <td class="rate">1.835</td>
                     <td>5, 10, 20, 50, 100, 200, 500</td>
                     <td class="coins">10, 5, 1, 0.5, 0.25</td>
                 </tr>
-
             </tbody>
         </table>
-
     </div>
 
     <div class="footer">
@@ -296,3 +264,4 @@
 
 </body>
 </html>
+```
